@@ -1,0 +1,77 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  background: #f0f2f5;
+  display: flex;
+  height: 100vh;
+}
+.container {
+  display: flex;
+  width: 100%;
+}
+.sidebar {
+  width: 300px;
+  background: #fff;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.main-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+input,
+button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:disabled {
+  background: #ccc;
+}
+button:hover:not(:disabled) {
+  background: #0056b3;
+}
+.status {
+  font-size: 12px;
+  color: #666;
+  word-break: break-all;
+}
+.question-block {
+  background: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.q-title {
+  font-weight: bold;
+  color: #333;
+}
+.q-opt {
+  margin-left: 20px;
+  color: #555;
+}
+.q-opt.correct {
+  color: green;
+  font-weight: bold;
+}
+.message {
+  margin-top: 10px;
+  font-weight: bold;
+}

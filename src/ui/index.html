@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Exam Mixer Pro - Offline</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="sidebar">
+        <h2>⚙️ Cấu hình</h2>
+
+        <div class="group">
+          <label>1. Chọn đề gốc (.docx/.txt)</label>
+          <button id="btnSelectFile">📂 Chọn File</button>
+          <span id="filePath" class="status">Chưa chọn file</span>
+        </div>
+
+        <div class="group">
+          <label>2. Thông tin đầu đề</label>
+          <input type="text" id="schoolName" placeholder="Tên trường" />
+          <input type="text" id="subject" placeholder="Môn thi" />
+          <input
+            type="text"
+            id="examName"
+            placeholder="Tên kỳ thi (VD: Giữa kỳ 1)"
+          />
+          <input
+            type="number"
+            id="time"
+            placeholder="Thời gian (phút)"
+            value="45"
+          />
+        </div>
+
+        <div class="group">
+          <label>3. Mã đề (ngăn cách dấu phẩy)</label>
+          <input
+            type="text"
+            id="examCodes"
+            placeholder="VD: 101, 102 (để trống tự sinh)"
+          />
+        </div>
+
+        <div class="group">
+          <button id="btnProcess" disabled>🚀 TRỘN & XUẤT FILE</button>
+        </div>
+
+        <div id="message" class="message"></div>
+      </div>
+
+      <div class="main-content">
+        <h2>👁️ Xem trước (Đề gốc)</h2>
+        <div id="previewArea">
+          <p>Vui lòng chọn file để phân tích...</p>
+        </div>
+        <div id="stats" class="stats"></div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
